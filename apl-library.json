@@ -3,7 +3,7 @@
  "package": "traceback2",
  "version": "1.0.0",
  "title": "مكتبة traceback2 للغة APL",
- "description": "مكتبة traceback2 للغة APL. كلمات عربية للغة APL تلف حزمة traceback2.",
+ "description": "نسخة احتياطية لوحدة تتبّع الأخطاء بأسماء عربية: الطباعة والإطار.",
  "entry": "traceback2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
