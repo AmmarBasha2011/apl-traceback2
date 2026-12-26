@@ -1,20 +1,21 @@
 {
- "name": "traceback2",
- "package": "traceback2",
- "version": "1.0.0",
- "title": "مكتبة traceback2 للغة APL",
- "description": "نسخة احتياطية لوحدة تتبّع الأخطاء بأسماء عربية: الطباعة والإطار.",
- "entry": "traceback2_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "traceback2"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "traceback2"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-traceback2"
+  "name": "traceback2",
+  "package": "traceback2",
+  "version": "1.0.0",
+  "title": "مكتبة traceback2 للغة APL",
+  "description": "نسخة احتياطية لوحدة تتبّع الأخطاء بأسماء عربية: الطباعة والإطار. six (~100 KB)",
+  "entry": "traceback2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "traceback2",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "traceback2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-traceback2"
 }
